@@ -3,7 +3,7 @@
         'name' => 'sharpapi/sharpapi.github.io',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'ead1fa84e1752cceabbe5032d45aca678e955880',
+        'reference' => 'c2738466e42d062566fb90a27fa697f6b9d5c97c',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'sharpapi/sharpapi.github.io' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'ead1fa84e1752cceabbe5032d45aca678e955880',
+            'reference' => 'c2738466e42d062566fb90a27fa697f6b9d5c97c',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
